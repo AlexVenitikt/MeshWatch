@@ -1,0 +1,41 @@
+# Build artifacts
+build/
+dist/
+out/
+bin/
+obj/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# Qt / QML
+*.qmlc
+*.jsc
+
+# Android / Gradle
+.gradle/
+local.properties
+captures/
+*.apk
+*.aab
+
+# IDE
+.idea/
+.vscode/
+*.user
+*.suo
+*.ncb
+*.opensdf
+*.sdf
+
+# OS / temp
+*.log
+*.tmp
+*.swp
+tmp/
+Thumbs.db
+.DS_Store

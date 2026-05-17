@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "messageType": "SyncSnapshot",
+  "messageId": "snapshot-001",
+  "timestamp": "2026-05-17T09:45:00Z",
+  "correlationId": null,
+  "payload": {
+    "syncStatus": {
+      "mode": "PHONE_BRIDGE",
+      "connectionState": "CONNECTED",
+      "lastSyncEpochMs": 1779011100000,
+      "connectionLabel": "Connected",
+      "staleData": false
+    },
+    "nodes": [
+      {
+        "nodeId": "node-ranger-2",
+        "shortName": "Ranger-2",
+        "longName": "Ranger-2",
+        "role": "router",
+        "lastHeardLabel": "12s ago",
+        "batteryLevel": 92,
+        "signalSummary": "RSSI -74 SNR 9.5",
+        "hopCountLabel": "1 hop",
+        "positionLabel": "55.75, 37.61",
+        "isFavorite": false,
+        "status": "active"
+      }
+    ],
+    "messages": [
+      {
+        "messageId": "msg-ranger-1",
+        "fromNodeName": "Ranger-2",
+        "text": "Need link check",
+        "unread": true
+      }
+    ]
+  }
+}

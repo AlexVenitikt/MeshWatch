@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "messageType": "CommandResult",
+  "messageId": "result-001",
+  "timestamp": "2026-05-17T09:46:00Z",
+  "correlationId": "cmd-1779011160000",
+  "payload": {
+    "commandType": "REQUEST_TELEMETRY",
+    "success": true,
+    "alert": false,
+    "title": "Telemetry updated",
+    "message": "Ranger-2 telemetry synced",
+    "mode": null,
+    "connectionState": null
+  }
+}

@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Main.qml</file>
+        <file>components/MetricCard.qml</file>
+        <file>components/NavButton.qml</file>
+        <file>components/QuickReplyChip.qml</file>
+        <file>components/StatusChip.qml</file>
+        <file>screens/DashboardScreen.qml</file>
+        <file>screens/DiagnosticsScreen.qml</file>
+        <file>screens/MessagesScreen.qml</file>
+        <file>screens/NodeDetailsScreen.qml</file>
+        <file>screens/NodesScreen.qml</file>
+        <file>screens/SettingsScreen.qml</file>
+        <file>themes/Theme.qml</file>
+    </qresource>
+</RCC>
